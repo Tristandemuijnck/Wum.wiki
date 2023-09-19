@@ -7,3 +7,5 @@ Het datamodel van dit project ziet er als volgt uit:
 
 ## Nieuws page
 De nieuws page omvat een manier om contact te houden met mede FDND'ers in de vorm van een chat.
+
+<img src="https://github.com/Tristandemuijnck/Wum/assets/43402897/d9a8271d-3f40-4e36-9348-46603e52bb18" width=500>
