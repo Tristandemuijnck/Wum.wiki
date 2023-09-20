@@ -1,28 +1,28 @@
-Feedback:
+# Feedback:
 
-Tips:
+## Tips:
 * Schrijf bewijslast gelijk op in de wiki. 
 * Gezamenlijk de layout maken om mee te werken (Efficiëntie).
-* 
+* Code Structuur verbeteren (Bijv. Components verder opdelen.)
 
 
-Tops:
+## Tops:
 
-* Communicatie
+* Stefan heeft de balans gevonden. (-Welke weten we niet)
+* Communicatie Fysiek en via Discord (Met behulp van Discord bots in de vorm van commit messages. Ook was iedereen standby om hulp te verlenen.
 * Testen ging prima, tussendoor zijn tests uitgevoerd om performance te checken.
-* Taakverdeling volgens het [Project Boardu](https://github.com/users/Tristandemuijnck/projects/8)
+* Taakverdeling volgens het [Project Board](https://github.com/users/Tristandemuijnck/projects/8)
 * Planning poker ging ook goed, aan de hand van de [Fibonacci](https://nl.wikipedia.org/wiki/Rij_van_Fibonacci) 
 
 
-Bewijslast:
+## Bewijslast:
 
-Code conventies:
-Custom properties:
-Prettier:
-
-
-Communicatie:
-Hoe ging de communicatie -> Details opschrijven (Discord, maar hoe?)
+Welke code conventies hebben wij gebruikt?
+* Custom properties:
+* Prettier:
+* Components
+* Semantics
+* Comments blocks
 
 
 
