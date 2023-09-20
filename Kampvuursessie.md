@@ -42,10 +42,27 @@ Tops:
 ### Siem 
 
 Tips:
+* Let op je HiFi schetsen in Figma. Zorg dat je ze op tijd erin zet voor je teamgenoten.
+* Meer verdiepen in SvelteKit/Prismic. Misschien een hobby website maken om te oefenen?
+
+Tops:
+* Snel basis van SvelteKit onder controle.
+* Goed betrokken bij samenwerking, aanwezig voor vragen.
+
+
+### Tristan
+
+Tips: 
+* Aanwezig zijn op de maandag ochtend.
+* Even je best doen voor het onder de knie krijgen van Prismic.
 
 
 Tops:
+* Altijd op standby voor teamgenoten. 
+* Pak je rust.
+* Altijd innovatief voor leuke implementaties.
 
+Tops: 
 
 
 
