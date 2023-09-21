@@ -4,31 +4,85 @@
 
 # Tools & resources
 
+Op de tools en resources page vind je handige websites voor het maken van leuke dingen. Deze pagina bevat een simpel data model waarmee deze 'cards' gebouwd worden. 
+
 ## Data Model
 
-Verzamelpagina - Tools
+In dit data model zijn er 5 belangrijke velden.
 
-De individuele - Tool
+* Name
+* Link (url)
+* Image 
+* Description
+* Content Relationship
 
-Hier is het data model te zien voor een individuele tool. Die bestaat uit een - Name, Link, Image & Description.
-![image](https://github.com/Tristandemuijnck/Wum/assets/64197688/87db3155-fa1f-425f-b382-f947812bc678)
+<img src="https://github.com/Tristandemuijnck/Wum/assets/64197688/4659be50-61d5-447f-8cda-b30b948b0813" width="500"> 
+ 
+Hier is het data model te zien voor een individuele tool.
 
+<img src="https://github.com/Tristandemuijnck/Wum/assets/64197688/892e2fa5-037f-4c06-aa1a-6d22d3d3ce26" width=500>
+
+Met de `Content Relationship` veld kunnen we velden koppelen. Tools Page met daarin een `UID` & een slice voor de content relationship
+
+<img src="https://github.com/Tristandemuijnck/Wum/assets/64197688/6cc5864c-5207-4f26-89be-17b97940e11a" width="500"> 
 
 ## Slicemachine
 
 ### FetchLinks probleem
 
+Bij het ophalen van de 'Nested' data uit Prismic a.d.v. `Content Relationship` moesten wij `fetchLinks` gebruiken. Dit heb je nodig om velden uit een ander document op te halen.
+
+Na veel error met het fetchen van deze data kwamen we op een flink knelpunt. De velden die in een slice staan kunnen niet worden opgehaald met Fetchlinks
 * niet mogelijk om met `fetchLinks` velden op te halen uit een slice.
 
-![image](https://github.com/Tristandemuijnck/Wum/assets/64197688/fedbf1ce-1601-4525-9d70-5807d79a9ac6)
+
+<img src="https://github.com/Tristandemuijnck/Wum/assets/64197688/fedbf1ce-1601-4525-9d70-5807d79a9ac6" width=500>
+* * Data model - ToolInfo
 
 
-Tools Page met daarin een `UID` & een slice voor de content relationship
-![image](https://github.com/Tristandemuijnck/Wum/assets/64197688/892e2fa5-037f-4c06-aa1a-6d22d3d3ce26)
+### Oplossing fetchLinks probleem
 
+De oplossing voor het bovenstaande probleem was om ons hele data model te herconstrueren. Dit hebben we met zijn alle overlegd en snel aangepast. Aangezien fetchLinks geen velden in slices kan fetchen, werkte ons data model niet. Door de slice - waarin alle ToolInfo stond -  weg te halen en de velden in de 'static zone' aan te maken in Slicemachine, was het mogelijk om de data te fetchen met fetchLinks. 
+
+Daarna konden we met deze regel:
+
+```js
+const page = await client.getByUID('tools', 'tools', {'fetchLinks': ['tool.name', 'tool.link', 'tool.visual', 'tool.description']});
+```
+
+Alle benodige velden ophalen uit het geselecteerde document.
+
+
+In de slice een [stukje code](https://github.com/Tristandemuijnck/Wum/blob/8f1590561141d7943a6359a6b86a7675f13a18c4/src/lib/slices/SingleTool/index.svelte#L6-L24) schrijven om de data in HTML om te toveren.
+
+```js
+<section data-slice-type={slice.slice_type} data-slice-variation={slice.variation}>
+	<section class="article-wrapper">
+		{#each slice.items as item}
+		<article class="section-item">
+			<a href="{item.tool.data.link.url}" target="_blank">
+				<div class="img-wrapper">
+					{#if item.tool.data.visual}
+						<img class="img-prismic" src="{item.tool.data.visual}" alt="">
+					{:else}
+						<img class="img-fallback" src="/img/logo.svg" alt="">
+					{/if}
+				</div>
+				<h3 class="tool-title">{item.tool.data.name}</h3>
+				<p class="tool-description"><em>{item.tool.data.description}</em></p>
+			</a>
+		</article>
+		{/each}
+	</section>
+</section>
+```
+<hr>
 
 ## Uitleg van Joost - FetchLinks (eerste week)
 
+In de eerste week waren wij al volop bezig met deze complexe materie, en waren wij al benieuwd naar de fetchLinks methode. Joost heeft ons hier een korte uitleg over gegeven en aan de hand van zijn voorbeeld hebben wij dit werkend gekregen.
+
+<hr>
 
 # Nieuws
 Op de nieuws site moet een chat te zien zijn met de laatst verzonden berichten in het Discord kanaal van FDND. Deze chat wordt uit het Discord kanaal gehaald met behulp van een bot. Aan deze bot zit vervolgens een API vast waar data uit te halen valt.
