@@ -16,15 +16,19 @@ In dit data model zijn er 5 belangrijke velden.
 * Description
 * Content Relationship
 
-<img src="https://github.com/Tristandemuijnck/Wum/assets/64197688/4659be50-61d5-447f-8cda-b30b948b0813" width="500"> 
- 
-Hier is het data model te zien voor een individuele tool.
 
-<img src="https://github.com/Tristandemuijnck/Wum/assets/64197688/892e2fa5-037f-4c06-aa1a-6d22d3d3ce26" width=500>
+|<img src="https://github.com/Tristandemuijnck/Wum/assets/64197688/4659be50-61d5-447f-8cda-b30b948b0813" width="500">|<img src="https://github.com/Tristandemuijnck/Wum/assets/64197688/6cc5864c-5207-4f26-89be-17b97940e11a" width="500">  |
+|:---:|:---:|
+| Hier is het data model te zien voor een individuele tool. | Met het `Content Relationship` veld kunnen we velden koppelen.  |
 
-Met de `Content Relationship` veld kunnen we velden koppelen. Tools Page met daarin een `UID` & een slice voor de content relationship
+| <img src="https://github.com/Tristandemuijnck/Wum/assets/64197688/892e2fa5-037f-4c06-aa1a-6d22d3d3ce26" width=500> |
+|:---:|
+| Custom type voor de 'tools' - UID + Slice | 
 
-<img src="https://github.com/Tristandemuijnck/Wum/assets/64197688/6cc5864c-5207-4f26-89be-17b97940e11a" width="500"> 
+
+
+
+
 
 ## Slicemachine
 
@@ -36,8 +40,9 @@ Na veel error met het fetchen van deze data kwamen we op een flink knelpunt. De 
 * niet mogelijk om met `fetchLinks` velden op te halen uit een slice.
 
 
-<img src="https://github.com/Tristandemuijnck/Wum/assets/64197688/fedbf1ce-1601-4525-9d70-5807d79a9ac6" width=500>
-* * Data model - ToolInfo
+| <img src="https://github.com/Tristandemuijnck/Wum/assets/64197688/fedbf1ce-1601-4525-9d70-5807d79a9ac6" width=500> |
+|:---:|
+|  Data model - ToolInfo |
 
 
 ### Oplossing fetchLinks probleem
