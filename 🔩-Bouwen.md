@@ -6,6 +6,14 @@
 
 ## Data Model
 
+Verzamelpagina - Tools
+
+De individuele - Tool
+
+Hier is het data model te zien voor een individuele tool. Die bestaat uit een - Name, Link, Image & Description.
+![image](https://github.com/Tristandemuijnck/Wum/assets/64197688/87db3155-fa1f-425f-b382-f947812bc678)
+
+
 ## Slicemachine
 
 ### FetchLinks probleem
