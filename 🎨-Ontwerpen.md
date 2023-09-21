@@ -1,9 +1,9 @@
 # Datamodel
 Het datamodel van dit project ziet er als volgt uit:
 
-|<img src="https://github.com/Tristandemuijnck/Wum/assets/43402897/27427fa6-d9c7-46a0-95e9-1269c26c6051" height=500>|
-|:---:|
-| Datamodel |
+|<img src="https://github.com/Tristandemuijnck/Wum/assets/43402897/27427fa6-d9c7-46a0-95e9-1269c26c6051" height=500>|<img src="https://github.com/Tristandemuijnck/Wum/assets/89298385/c977c81a-9bf9-495a-8f7b-4688b0e9a8a6" height=500>|
+|:---:||:---:|
+| Datamodel | Datamodel op het whiteboard uitgedacht |
 
 
 # Nieuws page
