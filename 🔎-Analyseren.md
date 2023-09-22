@@ -1,6 +1,10 @@
+## Het teamcanvas
+
 Aan het begin hebben we met z'n drieeën een team Canvas ingevuld om zo de rollen duidelijk te krijgen en de kwaliteiten van iedereen in kaart te krijgen.
 
 ![Schermafbeelding 2023-09-21 om 09 25 48](https://github.com/Tristandemuijnck/Wum/assets/89298385/850b4d35-d4a4-4a3d-ac71-22b4112010d5)
+
+## Planning Poker
 
 Ook hebben we vooraf een projectbord aangemaakt waarin we de scrum methode hebben gehanteerd en stories hebben aangemaakt om zo het proces goed te monitoren en taken toe te wijzen aan leden.
 
