@@ -2,6 +2,56 @@
 
 # Friends
 
+Op de vriendenpagina (index) zijn alle members van de squad te zien. 
+
+![Schermafbeelding 2023-09-22 om 11 10 54](https://github.com/Tristandemuijnck/Wum/assets/89298385/7feec824-77d7-4c5f-93a6-c93481bb6b02)
+
+## Scroll-driven animation
+
+Voor de members heb ik gebruik gemaakt van de scroll-driven animation API, gebaseerd uit de bron de we uit het gastcollege van Martijn 
+Hieruit heb ik voor het reveal effect gekozen. 
+
+```css
+	/* Keyframe Reveal effect */
+		.revealing-member {
+			/* Create View Timeline */
+			view-timeline-name: --revealing-image;
+			view-timeline-axis: block;
+
+			/* Attach animation, linked to the  View Timeline */
+			animation: linear reveal both;
+			animation-timeline: --revealing-image;
+
+			/* Tweak range when effect should run*/
+			animation-range: entry 10% cover 40%;
+		}
+```
+
+De keyframes die het effect mogelijk maakt
+
+```css
+		@keyframes reveal {
+			from {
+				opacity: 0;
+				clip-path: inset(45% 20% 45% 20%);
+			}
+			to {
+				opacity: 1;
+				clip-path: inset(0% 0% 0% 0%);
+			}
+		}
+```
+
+Probeer het zelf:
+https://wum.vercel.app/
+
+**Let op:** Het effect werkt alleen op de volgende browsers:
+* Chrome
+* Edge
+
+https://caniuse.com/?search=view-timeline
+
+
 # Tools & resources
 
 Op de tools en resources page vind je handige websites voor het maken van leuke dingen. Deze pagina bevat een simpel data model waarmee deze 'cards' gebouwd worden. 
