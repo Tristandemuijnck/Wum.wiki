@@ -107,6 +107,7 @@ const page = await client.getByUID('tools', 'tools', {'fetchLinks': ['tool.name'
 
 Alle benodige velden ophalen uit het geselecteerde document.
 
+### Slice code implementatie
 
 In de slice een [stukje code](https://github.com/Tristandemuijnck/Wum/blob/8f1590561141d7943a6359a6b86a7675f13a18c4/src/lib/slices/SingleTool/index.svelte#L6-L24) schrijven om de data in HTML om te toveren.
 
