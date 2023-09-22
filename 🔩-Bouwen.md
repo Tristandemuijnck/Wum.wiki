@@ -77,9 +77,6 @@ In dit data model zijn er 5 belangrijke velden.
 
 
 
-
-
-
 ## Slicemachine
 
 ### FetchLinks probleem
@@ -106,6 +103,8 @@ const page = await client.getByUID('tools', 'tools', {'fetchLinks': ['tool.name'
 ```
 
 Alle benodige velden ophalen uit het geselecteerde document.
+
+Verder hebben we deze kennis met elkaar gedeeld zodat we dit probleem kunnen tackelen in de toekomst.
 
 ### Slice code implementatie
 
